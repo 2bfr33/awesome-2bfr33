@@ -4,7 +4,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 ![Total](https://img.shields.io/badge/total-75-blue?style=flat-square) ![Active](https://img.shields.io/badge/active-73-brightgreen?style=flat-square) ![Slower](https://img.shields.io/badge/slower-2-orange?style=flat-square) ![Auto-update](https://img.shields.io/badge/auto--update-daily-lightgrey?style=flat-square)
 
-> Last snapshot: 2026-12-26 10:59 UTC
+> Last snapshot: 2026-12-27 11:11 UTC
 
 ## Group Index
 
@@ -21,11 +21,11 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 | # | Repository | Stars | Language |
 |---|-----------|-------|----------|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | ⭐ 511.2K | `TypeScript` |
-| 2 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 349.9K | `—` |
-| 3 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | ⭐ 236.5K | `Rust` |
-| 4 | [anthropics/skills](https://github.com/anthropics/skills) | ⭐ 212.4K | `Python` |
-| 5 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | ⭐ 204.6K | `Batchfile` |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | ⭐ 512.2K | `TypeScript` |
+| 2 | [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | ⭐ 350.3K | `—` |
+| 3 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | ⭐ 236.7K | `Rust` |
+| 4 | [anthropics/skills](https://github.com/anthropics/skills) | ⭐ 212.7K | `Python` |
+| 5 | [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | ⭐ 204.7K | `Batchfile` |
 
 ## Recently Starred (last 30 days)
 
@@ -37,37 +37,37 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)**
   A list of Free Software network services and web applications which can be hosted on your own servers<br>
-  <sub>Unknown | ★ 349.9K | pushed 2026-12-25 | fresh this week</sub>
+  <sub>Unknown | ★ 350.3K | pushed 2026-12-25 | fresh this week</sub>
 
 - **[pluja/awesome-privacy](https://github.com/pluja/awesome-privacy)**
   Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.<br>
-  <sub>TypeScript | ★ 20.5K | pushed 2026-12-15 | fresh this month</sub>
+  <sub>TypeScript | ★ 20.6K | pushed 2026-12-15 | fresh this month</sub>
 
 <h3 id="ai-and-automation">AI and Automation <sup>(8)</sup></h3>
 
-- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)**
-  The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in th...<br>
-  <sub>Python | ★ 153.1K | pushed 2026-12-26 | fresh this week</sub>
-
 - **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)**
   The best way to control Claude Code, Codex and more from any computer or phone<br>
-  <sub>TypeScript | ★ 112.8K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>TypeScript | ★ 113.7K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[anomalyco/opencode](https://github.com/anomalyco/opencode)**
   The open source coding agent.<br>
-  <sub>Rust | ★ 236.5K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Rust | ★ 236.7K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)**
   The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.<br>
-  <sub>Rust | ★ 131.1K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Rust | ★ 131.5K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)**
+  The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in th...<br>
+  <sub>Python | ★ 153.3K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)**
   Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods<br>
-  <sub>Python | ★ 35.2K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Python | ★ 35.3K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[anthropics/skills](https://github.com/anthropics/skills)**
   Public repository for Agent Skills<br>
-  <sub>Python | ★ 212.4K | pushed 2026-12-22 | fresh this week</sub>
+  <sub>Python | ★ 212.7K | pushed 2026-12-22 | fresh this week</sub>
 
 - **[Maciek-roboblog/Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor)**
   Real-time Claude Code usage monitor with predictions and warnings<br>
@@ -81,43 +81,51 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)**
   An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.<br>
-  <sub>Rust | ★ 137.7K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Rust | ★ 137.8K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[lyfie-org/papyra](https://github.com/lyfie-org/papyra)**
   Star if Papyra keeps your notes yours! A self-hosted, Google Keep-style notes app where every note is a plain Markdown file on your disk....<br>
-  <sub>C# | ★ 171 | pushed 2026-12-26 | fresh this week</sub>
-
-- **[kimdre/doco-cd](https://github.com/kimdre/doco-cd)**
-  Docker Compose Continuous Deployment<br>
-  <sub>Go | ★ 2.2K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>C# | ★ 171 | pushed 2026-12-27 | fresh this week</sub>
 
 - **[HeyPuter/puter](https://github.com/HeyPuter/puter)**
   🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.<br>
-  <sub>TypeScript | ★ 44.4K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>TypeScript | ★ 44.4K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[nicotsx/zerobyte](https://github.com/nicotsx/zerobyte)**
   Backup automation for self-hosters. Built on top of restic<br>
-  <sub>TypeScript | ★ 7.6K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>TypeScript | ★ 7.6K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)**
+  Proxmox VE Helper-Scripts (Community Edition)<br>
+  <sub>Shell | ★ 30.4K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[gethomepage/homepage](https://github.com/gethomepage/homepage)**
   A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations.<br>
-  <sub>JavaScript | ★ 34.2K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>JavaScript | ★ 34.3K | pushed 2026-12-27 | fresh this week</sub>
 
-- **[usememos/memos](https://github.com/usememos/memos)**
-  Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays...<br>
-  <sub>Go | ★ 65.3K | pushed 2026-12-26 | fresh this week</sub>
+- **[lissy93/dashy](https://github.com/lissy93/dashy)**
+  🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!<br>
+  <sub>Vue | ★ 27.3K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[ZoeyVid/NPMplus](https://github.com/ZoeyVid/NPMplus)**
   a fork of nginx-proxy-manager<br>
   <sub>JavaScript | ★ 2.5K | pushed 2026-12-26 | fresh this week</sub>
 
-- **[community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE)**
-  Proxmox VE Helper-Scripts (Community Edition)<br>
-  <sub>Shell | ★ 30.4K | pushed 2026-12-26 | fresh this week</sub>
+- **[henrygd/beszel](https://github.com/henrygd/beszel)**
+  Lightweight server monitoring with historical data, docker stats, and alerts.<br>
+  <sub>Go | ★ 28.4K | pushed 2026-12-26 | fresh this week</sub>
 
 - **[Termix-SSH/Termix](https://github.com/Termix-SSH/Termix)**
   Self-hosted, plugin-based server management.<br>
-  <sub>TypeScript | ★ 16.3K | pushed 2026-12-25 | fresh this week</sub>
+  <sub>TypeScript | ★ 16.3K | pushed 2026-12-26 | fresh this week</sub>
+
+- **[kimdre/doco-cd](https://github.com/kimdre/doco-cd)**
+  Docker Compose Continuous Deployment<br>
+  <sub>Go | ★ 2.2K | pushed 2026-12-26 | fresh this week</sub>
+
+- **[usememos/memos](https://github.com/usememos/memos)**
+  Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays...<br>
+  <sub>Go | ★ 65.3K | pushed 2026-12-26 | fresh this week</sub>
 
 - **[glanceapp/glance](https://github.com/glanceapp/glance)**
   A self-hosted dashboard that puts all your feeds in one place<br>
@@ -126,14 +134,6 @@ Auto-generated list of GitHub stars for **2bfr33**.
 - **[linkwarden/linkwarden](https://github.com/linkwarden/linkwarden)**
   ⚡️⚡️⚡️ Self-hosted collaborative bookmark manager to collect, read, annotate, and fully preserve what matters, all in one place.<br>
   <sub>TypeScript | ★ 20.9K | pushed 2026-12-25 | fresh this week</sub>
-
-- **[lissy93/dashy](https://github.com/lissy93/dashy)**
-  🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!<br>
-  <sub>Vue | ★ 27.3K | pushed 2026-12-25 | fresh this week</sub>
-
-- **[henrygd/beszel](https://github.com/henrygd/beszel)**
-  Lightweight server monitoring with historical data, docker stats, and alerts.<br>
-  <sub>Go | ★ 28.4K | pushed 2026-12-24 | fresh this week</sub>
 
 - **[sissbruecker/linkding](https://github.com/sissbruecker/linkding)**
   Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.<br>
@@ -145,7 +145,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[coder/code-server](https://github.com/coder/code-server)**
   VS Code in the browser<br>
-  <sub>TypeScript | ★ 80.1K | pushed 2026-12-19 | fresh this week</sub>
+  <sub>TypeScript | ★ 80.1K | pushed 2026-12-19 | fresh this month</sub>
 
 - **[hackthedev/dcts-shipping](https://github.com/hackthedev/dcts-shipping)**
   DCTS is an ambitious project with the goal to offer absolute independence through software with a no-bullshit mindset completely for free...<br>
@@ -165,13 +165,13 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 <h3 id="devops-and-security">DevOps and Security <sup>(8)</sup></h3>
 
-- **[apache/airflow](https://github.com/apache/airflow)**
-  Apache Airflow - A platform to programmatically author, schedule, and monitor workflows<br>
-  <sub>Python | ★ 48.1K | pushed 2026-12-26 | fresh this week</sub>
-
 - **[floci-io/floci](https://github.com/floci-io/floci)**
   Light, fluffy, and always free - The AWS Local Emulator alternative<br>
-  <sub>Java | ★ 32.7K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Java | ★ 32.7K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[apache/airflow](https://github.com/apache/airflow)**
+  Apache Airflow - A platform to programmatically author, schedule, and monitor workflows<br>
+  <sub>Python | ★ 48.1K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)**
   Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more<br>
@@ -187,7 +187,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)**
   Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real expl...<br>
-  <sub>TypeScript | ★ 55.2K | pushed 2026-12-21 | fresh this week</sub>
+  <sub>TypeScript | ★ 55.3K | pushed 2026-12-21 | fresh this week</sub>
 
 - **[Trooped/QuickBars](https://github.com/Trooped/QuickBars)**
   The Official QuickBars for Home Assistant Repository<br>
@@ -199,21 +199,29 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 <h3 id="media-and-content">Media and Content <sup>(9)</sup></h3>
 
-- **[autobrr/qui](https://github.com/autobrr/qui)**
-  A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers.<br>
-  <sub>Go | ★ 5.0K | pushed 2026-12-26 | fresh this week</sub>
-
-- **[debridmediamanager/debrid-media-manager](https://github.com/debridmediamanager/debrid-media-manager)**
-  Debrid Media Manager. Curate an infinite media library. A free web app to search, add and manage torrents on Real-Debrid, AllDebrid, TorB...<br>
-  <sub>TypeScript | ★ 1.5K | pushed 2026-12-26 | fresh this week</sub>
-
 - **[mpv-player/mpv](https://github.com/mpv-player/mpv)**
   🎥 Command line media player<br>
-  <sub>C | ★ 38.8K | pushed 2026-12-25 | fresh this week</sub>
+  <sub>C | ★ 38.8K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)**
+  HandBrake's development repository<br>
+  <sub>C | ★ 25.6K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[autobrr/qui](https://github.com/autobrr/qui)**
+  A fast, single-binary qBittorrent web UI: manage multiple instances, automate torrent workflows, and cross-seed across trackers.<br>
+  <sub>Go | ★ 5.0K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[TypesettingTools/Aegisub](https://github.com/TypesettingTools/Aegisub)**
+  Cross-platform advanced subtitle editor<br>
+  <sub>C++ | ★ 2.1K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)**
   🎥 Make videos programmatically with React<br>
-  <sub>TypeScript | ★ 81.6K | pushed 2026-12-25 | fresh this week</sub>
+  <sub>TypeScript | ★ 81.8K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[debridmediamanager/debrid-media-manager](https://github.com/debridmediamanager/debrid-media-manager)**
+  Debrid Media Manager. Curate an infinite media library. A free web app to search, add and manage torrents on Real-Debrid, AllDebrid, TorB...<br>
+  <sub>TypeScript | ★ 1.5K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[nicotine-plus/nicotine-plus](https://github.com/nicotine-plus/nicotine-plus)**
   Graphical client for the Soulseek peer-to-peer network<br>
@@ -223,19 +231,15 @@ Auto-generated list of GitHub stars for **2bfr33**.
   A modern client-server application for the Soulseek file sharing network.<br>
   <sub>C# | ★ 4.5K | pushed 2026-12-24 | fresh this week</sub>
 
-- **[HandBrake/HandBrake](https://github.com/HandBrake/HandBrake)**
-  HandBrake's development repository<br>
-  <sub>C | ★ 25.6K | pushed 2026-12-24 | fresh this week</sub>
-
-- **[TypesettingTools/Aegisub](https://github.com/TypesettingTools/Aegisub)**
-  Cross-platform advanced subtitle editor<br>
-  <sub>C++ | ★ 2.1K | pushed 2026-12-24 | fresh this week</sub>
-
 - **[sirrobot01/decypharr](https://github.com/sirrobot01/decypharr)**
   Media gateway for Debrid & Usenet.<br>
-  <sub>Go | ★ 962 | pushed 2026-12-08 | fresh this month</sub>
+  <sub>Go | ★ 964 | pushed 2026-12-08 | fresh this month</sub>
 
 <h3 id="system-desktop-and-mobile">System, Desktop and Mobile <sup>(10)</sup></h3>
+
+- **[duckdb/pg_duckdb](https://github.com/duckdb/pg_duckdb)**
+  DuckDB-powered Postgres for high performance apps & analytics.<br>
+  <sub>C++ | ★ 3.4K | pushed 2026-12-26 | fresh this week</sub>
 
 - **[nicolargo/glances](https://github.com/nicolargo/glances)**
   Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.<br>
@@ -255,11 +259,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)**
   Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates<br>
-  <sub>PowerShell | ★ 69.1K | pushed 2026-12-23 | fresh this week</sub>
-
-- **[duckdb/pg_duckdb](https://github.com/duckdb/pg_duckdb)**
-  DuckDB-powered Postgres for high performance apps & analytics.<br>
-  <sub>C++ | ★ 3.4K | pushed 2026-12-16 | fresh this month</sub>
+  <sub>PowerShell | ★ 69.2K | pushed 2026-12-23 | fresh this week</sub>
 
 - **[valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)**
   This project aims to enhance the working environment on Windows<br>
@@ -267,7 +267,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts)**
   Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troublesh...<br>
-  <sub>Batchfile | ★ 204.6K | pushed 2026-11-11 | active</sub>
+  <sub>Batchfile | ★ 204.7K | pushed 2026-11-11 | active</sub>
 
 - **[ckb-next/ckb-next](https://github.com/ckb-next/ckb-next)**
   RGB Driver for Linux<br>
@@ -281,31 +281,35 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[morluto/rea](https://github.com/morluto/rea)**
   Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools<br>
-  <sub>TypeScript | ★ 511.2K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>TypeScript | ★ 512.2K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[zauberzeug/nicegui](https://github.com/zauberzeug/nicegui)**
+  Create web-based user interfaces with Python. The nice way.<br>
+  <sub>Python | ★ 16.4K | pushed 2026-12-27 | fresh this week</sub>
 
 - **[storytold/photocraft](https://github.com/storytold/photocraft)**
   PhotoCraft: An open-source photo editor written from scratch in pure Rust<br>
-  <sub>Rust | ★ 86.1K | pushed 2026-12-26 | fresh this week</sub>
+  <sub>Rust | ★ 86.2K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[Stremio/stremio-web](https://github.com/Stremio/stremio-web)**
+  Stremio - Freedom to Stream<br>
+  <sub>TypeScript | ★ 16.0K | pushed 2026-12-27 | fresh this week</sub>
+
+- **[storytold/artcraft](https://github.com/storytold/artcraft)**
+  ArtCraft is an intentional crafting engine for artists, designers, and filmmakers<br>
+  <sub>Rust | ★ 44.4K | pushed 2026-12-26 | fresh this week</sub>
+
+- **[scrapy/scrapy](https://github.com/scrapy/scrapy)**
+  Scrapy, a fast high-level web crawling & scraping framework for Python.<br>
+  <sub>Python | ★ 66.0K | pushed 2026-12-26 | fresh this week</sub>
 
 - **[searxng/searxng](https://github.com/searxng/searxng)**
   SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither track...<br>
   <sub>Python | ★ 40.9K | pushed 2026-12-26 | fresh this week</sub>
 
-- **[storytold/artcraft](https://github.com/storytold/artcraft)**
-  ArtCraft is an intentional crafting engine for artists, designers, and filmmakers<br>
-  <sub>Rust | ★ 44.3K | pushed 2026-12-26 | fresh this week</sub>
-
-- **[zauberzeug/nicegui](https://github.com/zauberzeug/nicegui)**
-  Create web-based user interfaces with Python. The nice way.<br>
-  <sub>Python | ★ 16.4K | pushed 2026-12-26 | fresh this week</sub>
-
 - **[open-webui/open-webui](https://github.com/open-webui/open-webui)**
   User-friendly AI Interface (Supports Ollama, OpenAI API, ...)<br>
-  <sub>Svelte | ★ 162.1K | pushed 2026-12-25 | fresh this week</sub>
-
-- **[Stremio/stremio-web](https://github.com/Stremio/stremio-web)**
-  Stremio - Freedom to Stream<br>
-  <sub>TypeScript | ★ 16.0K | pushed 2026-12-24 | fresh this week</sub>
+  <sub>Svelte | ★ 162.2K | pushed 2026-12-25 | fresh this week</sub>
 
 - **[dbt-labs/dbt](https://github.com/dbt-labs/dbt)**
   dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications.<br>
@@ -327,10 +331,6 @@ Auto-generated list of GitHub stars for **2bfr33**.
   An orchestration platform for the development, production, and observation of data assets.<br>
   <sub>Python | ★ 16.6K | pushed 2026-12-23 | fresh this week</sub>
 
-- **[scrapy/scrapy](https://github.com/scrapy/scrapy)**
-  Scrapy, a fast high-level web crawling & scraping framework for Python.<br>
-  <sub>Python | ★ 66.0K | pushed 2026-12-22 | fresh this week</sub>
-
 - **[lnagel/hass-komfovent](https://github.com/lnagel/hass-komfovent)**
   Home Assistant Komfovent C6, C6M and C8 air handling units integration<br>
   <sub>Python | ★ 53 | pushed 2026-12-22 | fresh this week</sub>
@@ -339,7 +339,7 @@ Auto-generated list of GitHub stars for **2bfr33**.
 
 - **[dbt-labs/dbt-utils](https://github.com/dbt-labs/dbt-utils)**
   Utility functions for dbt projects.<br>
-  <sub>Makefile | ★ 1.8K | pushed 2026-12-17 | fresh this month</sub>
+  <sub>Makefile | ★ 1.9K | pushed 2026-12-17 | fresh this month</sub>
 
 ## Slower Projects (2)
 
